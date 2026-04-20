@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Electric Muse | AI Instagram Automation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0e0e0e;
+        }
+        h1, h2, h3, .headline {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131313;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #484847;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #ff8aa5;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-container": "#5f4a00",
+                        "secondary-fixed": "#eac4ff",
+                        "on-surface-variant": "#adaaaa",
+                        "primary-container": "#ff7196",
+                        "surface": "#0e0e0e",
+                        "secondary-dim": "#c87dfb",
+                        "on-secondary": "#3a005c",
+                        "on-primary": "#620027",
+                        "surface-container-low": "#131313",
+                        "tertiary": "#ffe6aa",
+                        "surface-container-high": "#20201f",
+                        "primary-dim": "#ff6c93",
+                        "background": "#0e0e0e",
+                        "surface-container-highest": "#262626",
+                        "on-surface": "#ffffff",
+                        "error-container": "#a70138",
+                        "on-secondary-fixed-variant": "#742aa5",
+                        "surface-dim": "#0e0e0e",
+                        "on-error": "#490013",
+                        "primary-fixed": "#ff7196",
+                        "outline": "#767575",
+                        "tertiary-fixed-dim": "#eac96f",
+                        "on-primary-fixed": "#000000",
+                        "on-tertiary-fixed-variant": "#6b5300",
+                        "surface-container": "#1a1a1a",
+                        "inverse-surface": "#fcf9f8",
+                        "secondary-container": "#6a1c9b",
+                        "outline-variant": "#484847",
+                        "on-secondary-fixed": "#530081",
+                        "primary-fixed-dim": "#ff5486",
+                        "primary": "#ff8aa5",
+                        "surface-container-lowest": "#000000",
+                        "surface-variant": "#262626",
+                        "on-tertiary": "#6a5200",
+                        "surface-bright": "#2c2c2c",
+                        "on-secondary-container": "#e9c2ff",
+                        "on-error-container": "#ffb2b9",
+                        "inverse-primary": "#bc0652",
+                        "on-primary-container": "#4d001d",
+                        "tertiary-fixed": "#f9d77b",
+                        "on-background": "#ffffff",
+                        "tertiary-container": "#f9d77b",
+                        "inverse-on-surface": "#565555",
+                        "tertiary-dim": "#eac96f",
+                        "error-dim": "#d73357",
+                        "on-tertiary-fixed": "#493800",
+                        "secondary": "#cb80fe",
+                        "secondary-fixed-dim": "#e2b1ff",
+                        "on-primary-fixed-variant": "#5e0025",
+                        "error": "#ff6e84",
+                        "surface-tint": "#ff8aa5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- Top Navigation Bar -->
+<header class="bg-[#0e0e0e]/80 backdrop-blur-xl docked full-width top-0 sticky z-50 shadow-[0_32px_32px_-12px_rgba(203,128,254,0.06)] flex justify-between items-center w-full px-6 py-4">
+<div class="text-2xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-[#ff8aa5] to-[#ff7196] font-['Plus_Jakarta_Sans']">
+            Electric Muse
+        </div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-[#ff8aa5] font-bold font-['Plus_Jakarta_Sans'] tracking-tight hover:text-[#ff8aa5] transition-colors duration-300" href="#">Create</a>
+<a class="text-[#adaaaa] font-['Plus_Jakarta_Sans'] tracking-tight hover:text-[#ff8aa5] transition-colors duration-300" href="#">Process</a>
+<a class="text-[#adaaaa] font-['Plus_Jakarta_Sans'] tracking-tight hover:text-[#ff8aa5] transition-colors duration-300" href="#">Studio</a>
+<a class="text-[#adaaaa] font-['Plus_Jakarta_Sans'] tracking-tight hover:text-[#ff8aa5] transition-colors duration-300" href="#">History</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-[#adaaaa] active:scale-95 transition-transform" data-icon="account_circle">account_circle</button>
+<button class="material-symbols-outlined text-[#adaaaa] active:scale-95 transition-transform" data-icon="settings">settings</button>
+</div>
+</header>
+<div class="flex">
+<!-- Side Navigation Bar -->
+<aside class="hidden lg:flex flex-col h-screen w-64 sticky left-0 top-[72px] py-8 bg-[#131313] font-['Plus_Jakarta_Sans']">
+<div class="px-6 mb-8">
+<div class="text-lg font-black text-[#ff8aa5]">Studio Alpha</div>
+<div class="text-xs uppercase tracking-widest text-on-surface-variant">Pro Plan</div>
+</div>
+<nav class="flex flex-col gap-1">
+<a class="bg-gradient-to-r from-[#ff8aa5] to-[#ff7196] text-[#620027] rounded-xl px-4 py-3 mx-2 my-1 font-medium text-sm uppercase tracking-widest flex items-center gap-3 hover:translate-x-1 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                    Create
+                </a>
+<a class="text-[#adaaaa] px-4 py-3 mx-2 my-1 font-medium text-sm uppercase tracking-widest flex items-center gap-3 hover:bg-[#20201f] transition-all duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="sync">sync</span>
+                    Process
+                </a>
+<a class="text-[#adaaaa] px-4 py-3 mx-2 my-1 font-medium text-sm uppercase tracking-widest flex items-center gap-3 hover:bg-[#20201f] transition-all duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="movie_edit">movie_edit</span>
+                    Studio
+                </a>
+<a class="text-[#adaaaa] px-4 py-3 mx-2 my-1 font-medium text-sm uppercase tracking-widest flex items-center gap-3 hover:bg-[#20201f] transition-all duration-200 hover:translate-x-1" href="#">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+                    History
+                </a>
+</nav>
+<div class="mt-auto px-4">
+<button class="w-full bg-surface-container-highest text-secondary font-bold py-4 rounded-xl flex items-center justify-center gap-2 hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+                    New Project
+                </button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 min-h-screen p-6 md:p-10 max-w-7xl mx-auto">
+<!-- Hero Header Section -->
+<section class="mb-12">
+<h1 class="text-5xl md:text-6xl font-extrabold tracking-tighter mb-4 text-on-surface">
+                    Turn Dreams into <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Viral Content.</span>
+</h1>
+<p class="text-on-surface-variant max-w-2xl text-lg font-body">
+                    Automate your Instagram presence with The Electric Muse. Pure AI power meets high-end editorial aesthetics.
+                </p>
+</section>
+<!-- Input Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Instructions & Context -->
+<div class="lg:col-span-7 space-y-8">
+<div class="bg-surface-container rounded-xl p-6 shadow-[0_32px_32px_-12px_rgba(203,128,254,0.06)] border-l-2 border-tertiary">
+<label class="block text-xs font-bold uppercase tracking-widest text-tertiary mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="lightbulb">lightbulb</span>
+                            AI Generation Instructions (PRD)
+                        </label>
+<textarea class="w-full bg-surface-container-high border-none rounded-lg text-on-surface p-4 focus:ring-2 focus:ring-primary h-64 font-body text-base placeholder-on-surface-variant/30" placeholder="Example: Create a minimalist lifestyle post for a coffee brand. Use a warm, moody aesthetic with cinematic lighting. The caption should focus on mindful mornings..."></textarea>
+</div>
+<div class="bg-surface-container rounded-xl p-6">
+<div class="flex justify-between items-center mb-6">
+<h3 class="headline text-xl font-bold">Background Library</h3>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:underline">
+                                View All
+                                <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<!-- Horizontal Scrollable Grid -->
+<div class="flex gap-4 overflow-x-auto pb-4 scroll-smooth snap-x">
+<div class="flex-shrink-0 w-48 snap-start group cursor-pointer">
+<div class="h-64 rounded-xl overflow-hidden mb-2 bg-surface-container-highest relative">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="fashion model posing against a minimalist concrete wall with high fashion lighting and deep shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC6xJIbD1P0KAFo_HjTxdMMSXk1_18rg_wxdeT_WN-BUXAxmpjsbub73hoWN-TCfa8JqWWTRE5KwP6Xixv1XbeXrLa_dBcqPDedIAWntddGa0NmotW-7rXtCEQP7xNS4datn2IQg72c9H4IoYf00yjzaPjErwFmQEAApcEBxVaoLTuxz7DdRCsNJISTaWeof0czo6RAJRTMHuV1ruIiurwPPxGs49QrJSkSfr3hDOeqjFltBJOYIzznvjokADgpL_RVEsZ0lftpw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<span class="text-xs font-bold uppercase tracking-tighter text-on-surface-variant">Editorial Noir</span>
+</div>
+<div class="flex-shrink-0 w-48 snap-start group cursor-pointer">
+<div class="h-64 rounded-xl overflow-hidden mb-2 bg-surface-container-highest relative">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="modern coffee cup on a wooden table with soft morning sunlight and blurred plant background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7N63GIVLUUAm-D7j-h9RVbPwhIs6Hlj7-mOYh98JijzdjF8zqj7eEVTgc9EKr2VGMA1WiYDOSutjIvzLEswqxH7vo_hVD1y4aekcIKn8L1KnLG3kldz6oP5Xo334npx57MkTShc7nEOKeD3BoscDLfYtmGKwGoCwWEmno-mfgNmG4hhaN81E-RbfaMKmqIZyjVei4cDQh3GmEB3hpZUZ3j9kb4kez9NeoPiOTyahH4cNkrHJCPnYh_OmcU043s9h5HXGk-ICuWA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<span class="text-xs font-bold uppercase tracking-tighter text-on-surface-variant">Soft Morning</span>
+</div>
+<div class="flex-shrink-0 w-48 snap-start group cursor-pointer">
+<div class="h-64 rounded-xl overflow-hidden mb-2 bg-surface-container-highest relative border-2 border-primary">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="futuristic digital tech aesthetic with neon blue and pink glowing lines in a dark space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0Pq9oG8Z_XocZhpnYL2FMuWZQ9e9-5SOw5gz1MrsTSIbvXWK0kbJC_2i9WUnQvHAIWEd2LJKr_mcjPLX85QmbUjAijVqj99ujOZSwrPmGVqvqPYyhnrAfUeyh9Pn_msGTLVM_bEepAAap5_r8hJz2ljKT6KFDzfi-iWEtCwHMZD-BQ8TIpVucJF8QD8Jg8JfLxybcOwVkuoU1cmLV2zxdI1HKOCv8fEBbykyraT8veEoJHTucEiycVMvq9eS6tyz4VBLNM8H61g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute top-2 right-2 bg-primary rounded-full p-1 shadow-lg">
+<span class="material-symbols-outlined text-[12px] text-on-primary" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+<span class="text-xs font-bold uppercase tracking-tighter text-primary">Cyber Studio</span>
+</div>
+<div class="flex-shrink-0 w-48 snap-start group cursor-pointer">
+<div class="h-64 rounded-xl overflow-hidden mb-2 bg-surface-container-highest relative">
+<img alt="" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="luxury designer clothes on an elegant marble floor with soft neutral color tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxEnUkg8sx9Fvafnb92QutOU7Zo8COWC4cRKfsiGHlhDvXucGn4nGBqYHwCm0prUrYGtEL_EljSMT1_olodN2ybY-N-ZsjtjX-TeIsmV9MnvpNnCg6QHcNfitedWdY3NkHGADc5bPPEoOMJPPIbBe0A6zlkFmPljWRN0FD4-2ZSguHMENtuYfFXcQbJgspjxvJCsKk0jjqe0yC9WC1hgw2BtVi7RYjhNmG4U-zG6DZRzPAbh8_rKCELKhxdegpM-CrwqWFNaEQ1g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<span class="text-xs font-bold uppercase tracking-tighter text-on-surface-variant">Luxe Marble</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Media Upload & Global CTA -->
+<div class="lg:col-span-5 space-y-8">
+<!-- Upload Zone -->
+<div class="bg-surface-container-high rounded-xl p-8 flex flex-col items-center justify-center border-2 border-dashed border-outline-variant/30 group hover:border-primary transition-all duration-300 relative overflow-hidden h-[400px]">
+<div class="z-10 text-center">
+<div class="w-16 h-16 bg-surface-container-highest rounded-full flex items-center justify-center mb-6 mx-auto group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary" data-icon="add_photo_alternate" style="font-variation-settings: 'FILL' 1;">add_photo_alternate</span>
+</div>
+<h4 class="headline text-2xl font-bold mb-2">Upload Photo</h4>
+<p class="text-on-surface-variant text-sm mb-6">Drag and drop or click to browse</p>
+<!-- Watermark Callout -->
+<div class="bg-secondary-container/30 backdrop-blur-md rounded-lg py-2 px-4 flex items-center gap-2 mx-auto inline-flex border border-outline-variant/20">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="magic_button">magic_button</span>
+<span class="text-xs font-bold text-on-secondary-container uppercase tracking-wide">Auto-Remove Watermarks</span>
+</div>
+</div>
+<!-- Ghost background for upload area -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<img alt="" class="w-full h-full object-cover" data-alt="abstract flowing liquid metal texture with soft pink and purple reflections" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH6hwhFdpXPYwQ4dPDmsnYtHov4CK13rWHYf3aai_CZ0viTO3ohAvH9PiJDYgYEKIr3QFMtD2jxSXgoi1JupmQbzFMBrVb175deSqT_t1jP1cBhPEcvZqAAmHGfpFeOdTvn3W4_pX66d4S6wxah2NxN_w8txcNxIEGv0_f787Xrn9pe_NZq9Tmpcy854bV3hAFbiUoncpY7XltVU-7_KDFS1-udGWH_t97NztfUBeMvyqC84kF4Rz_9DgzKWdPynsi112iUUieVg"/>
+</div>
+</div>
+<!-- AI Insights / Tools Selection -->
+<div class="bg-surface-container rounded-xl p-6">
+<h4 class="text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-4">Post Settings</h4>
+<div class="grid grid-cols-2 gap-3">
+<button class="bg-surface-container-high p-4 rounded-xl text-left border border-outline-variant/20 hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-secondary mb-2 block" data-icon="aspect_ratio">aspect_ratio</span>
+<span class="text-sm font-bold block">1:1 Square</span>
+</button>
+<button class="bg-surface-container-high p-4 rounded-xl text-left border border-outline-variant/20 hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-tertiary mb-2 block" data-icon="smartphone">smartphone</span>
+<span class="text-sm font-bold block">9:16 Reel</span>
+</button>
+</div>
+</div>
+<!-- Global CTA -->
+<button class="w-full h-20 bg-gradient-to-r from-[#ff8aa5] to-[#ff7196] rounded-xl flex items-center justify-between px-8 group overflow-hidden relative active:scale-95 transition-all">
+<div class="flex items-center gap-4 z-10">
+<span class="material-symbols-outlined text-on-primary text-3xl" data-icon="auto_fix_high" style="font-variation-settings: 'FILL' 1;">auto_fix_high</span>
+<span class="text-xl font-extrabold text-on-primary tracking-tight">Buat Postingan</span>
+</div>
+<span class="material-symbols-outlined text-on-primary text-3xl transition-transform group-hover:translate-x-2 z-10" data-icon="arrow_right_alt">arrow_right_alt</span>
+<!-- Button Glow Effect -->
+<div class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</button>
+</div>
+</div>
+<!-- Footer Meta Info -->
+<footer class="mt-20 pt-10 border-t border-outline-variant/10 text-center">
+<p class="text-on-surface-variant text-xs uppercase tracking-[0.2em]">Powered by Electric Muse AI Core Engine v4.0</p>
+</footer>
+</main>
+</div>
+<!-- Mobile Bottom Navigation -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 bg-[#0e0e0e]/90 backdrop-blur-xl flex justify-around items-center py-4 z-50">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Create</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="sync">sync</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Process</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="movie_edit">movie_edit</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Studio</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">History</span>
+</button>
+</nav>
+</body></html>
